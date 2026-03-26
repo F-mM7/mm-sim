@@ -1,0 +1,6 @@
+# Python dependencies for mm-sim
+
+# Webスクレイピング
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0

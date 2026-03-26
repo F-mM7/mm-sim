@@ -1,0 +1,55 @@
+{
+  "start_datetime": "2025-12-10 18:58:03",
+  "end_datetime": "2025-12-10 18:58:03",
+  "success": false,
+  "days": 1,
+  "altitude": 3000,
+  "survivors": 6,
+  "food_remaining": 29,
+  "party_status": [
+    {
+      "name": "K2",
+      "alive": true,
+      "hp": 15,
+      "sanity": 90
+    },
+    {
+      "name": "穂高梓",
+      "alive": true,
+      "hp": 18,
+      "sanity": 80
+    },
+    {
+      "name": "コージー",
+      "alive": true,
+      "hp": 17,
+      "sanity": 30
+    },
+    {
+      "name": "探索者A",
+      "alive": true,
+      "hp": 22,
+      "sanity": 55
+    },
+    {
+      "name": "探索者B",
+      "alive": true,
+      "hp": 24,
+      "sanity": 60
+    },
+    {
+      "name": "探索者C",
+      "alive": true,
+      "hp": 20,
+      "sanity": 65
+    }
+  ],
+  "logs": [
+    {
+      "altitude": 3000,
+      "day": 1,
+      "event": "落石: K2が発見して回避",
+      "details": {}
+    }
+  ]
+}
